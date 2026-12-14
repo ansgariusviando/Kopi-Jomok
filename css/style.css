@@ -14,6 +14,14 @@ body {
     line-height: 1.6;
 }
 
+.a, .a:focus, .a:focus-visible {
+    -webkit-tap-highlight-color: rgb(200,120,50,0.15);
+    outline: none;
+    outline: 2px solid rgb(200, 120, 50);
+}
+
+
+
 .section-title {
     font-size: 2.25rem;
     font-weight: 700;
@@ -41,9 +49,8 @@ body {
     margin: 0 16px;
 }
 
-.nav a:hover {
+.nav a:hover, .nav a:active {
     color: rgb(200, 120, 50);
-
 }
 
 .nav a.active {
@@ -81,7 +88,7 @@ body {
     border-radius: 8px;
 }
 
-.button:hover {
+.button:hover, .button:active {
     background-color: rgb(160, 90, 30);
 }
 
@@ -100,7 +107,7 @@ body {
 }
 
 .menu-list {
-    width: 760px;
+    max-width: 760px; width:100%;
     margin: 0 auto;
     border: 1px solid rgb(226, 210, 190);
     border-radius: 16px;
@@ -133,6 +140,8 @@ body {
     border-radius: 999px;
     margin-left: 8px;
     vertical-align: middle;
+    display: inline-block;
+    white-space: nowrap;
 }
 
 .menu-desc {
@@ -150,7 +159,7 @@ body {
 }
 
 .about-card {
-    width: 1140px;
+    max-width: 1140px; width: 100%;
     margin: 0 auto;
     background-color: rgb(255, 255, 255);
     padding: 48px;
@@ -177,7 +186,7 @@ body {
 }
 
 .quote-box {
-    width: 760px;
+    max-width: 760px; width:100%;
     margin: 0 auto;
     background-color: rgb(255, 255, 255);
     padding: 40px 48px;
@@ -231,3 +240,40 @@ body {
     opacity: 0.75;
 }
 
+@media (max-width: 768px) {
+    .nav a{
+        margin: 0 10px;
+        font-size: 1rem;
+    }
+    .hero {
+        padding: 64px 20px;
+    }
+    .hero-title {
+        font-size: 2.25rem;
+    }
+    .hero-text {
+    font-size: 1.05rem;
+    }
+    .section-title {
+    font-size: 1.75rem;
+    }
+    .menu, .about, .testimonial {
+    padding: 48px 16px;
+    }
+    .menu-item {
+    padding: 16px 20px;
+    }
+    .about-card {
+    padding: 24px 20px;
+    }
+    .quote-box {
+    padding: 28px 20px;
+    }
+    .quote-text {
+    font-size: 1.125rem;
+    } 
+    .quote-box::before {
+    font-size: 3rem;
+    }
+
+}
